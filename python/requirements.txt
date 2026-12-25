@@ -46,7 +46,7 @@ msgpack==1.0.3
 munkres==1.1.4
 nest-asyncio @ file:///tmp/build/80754af9/nest-asyncio_1613680548246/work
 numpy @ file:///C:/ci_310/numpy_and_numpy_base_1643798589088/work
-opencv-python==4.5.5.64
+opencv-python==4.8.1.78
 packaging @ file:///tmp/build/80754af9/packaging_1637314298585/work
 parso @ file:///opt/conda/conda-bld/parso_1641458642106/work
 pickleshare @ file:///tmp/build/80754af9/pickleshare_1606932040724/work
