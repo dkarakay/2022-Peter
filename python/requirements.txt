@@ -29,7 +29,7 @@ googleapis-common-protos==1.56.0
 grpc-google-iam-v1==0.12.3
 grpcio==1.45.0
 grpcio-status==1.45.0
-httplib2==0.20.4
+httplib2==0.32.0
 idna @ file:///tmp/build/80754af9/idna_1637925883363/work
 ipykernel @ file:///C:/ci/ipykernel_1646982785443/work/dist/ipykernel-6.9.1-py3-none-any.whl
 ipython @ file:///C:/ci/ipython_1646930408405/work
