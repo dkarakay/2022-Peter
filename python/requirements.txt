@@ -50,7 +50,7 @@ opencv-python==4.5.5.64
 packaging @ file:///tmp/build/80754af9/packaging_1637314298585/work
 parso @ file:///opt/conda/conda-bld/parso_1641458642106/work
 pickleshare @ file:///tmp/build/80754af9/pickleshare_1606932040724/work
-Pillow==9.0.1
+Pillow==13.0.0
 prompt-toolkit @ file:///tmp/build/80754af9/prompt-toolkit_1633440160888/work
 proto-plus==1.20.3
 protobuf==3.20.0
